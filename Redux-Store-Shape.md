@@ -1,5 +1,7 @@
 ## Store Shape
 
+```
+
 store = {
 session: {
    user: {}
@@ -43,6 +45,6 @@ reviews: {
   },
 };
 
-
+```
 
 
