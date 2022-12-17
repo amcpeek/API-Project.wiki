@@ -14,3 +14,13 @@ Read: On the single site page, all reviews of a given spot are shown.
 Create: If the user is logged, a button is shown for them to edit the spot. A user can only review each spot once.
 Edit: A user can edit their own reviews.
 Delete: A user can delete their own reviews.
+
+## Search: 
+One can filter by region or max price currently. The adding guests, children, and pets is not functional. The search feature also isn't functional yet.
+
+## Profile Page:
+Here a user can see all of their spots and all the reviews they wrote. 
+
+## Footer:
+This links to my LinkedIn and Github public accounts.
+
