@@ -10,6 +10,9 @@ spots: {
   [spotId]: {
       spotData,
   }
+  [currentOwnersSpots]: {
+      [spotId]: {
+           spotData,
 },
 oneSpot: {
   [spotId]: {
@@ -21,11 +24,27 @@ oneSpot: {
 },
 reviews: {
    [reviewId]: {
+      reviewData,
       User: {
          userData,
       },
       ReviewImages: [imagesData],
       },
+   [currentUsersReviews]: {
+        [reviewId] : {
+              reviewData,
+              User: {
+                  userData,
+              },
+              Spot: {
+                  spotData
+              },
+              ReviewImages:     
+                  [imagesData],
+              },
+                 
+
+
    }
 // Note: Bookings has not been added to the store yet, but the shape will be as follows: 
  bookings: {
